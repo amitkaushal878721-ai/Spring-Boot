@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:util="http://www.springframework.org/schema/util" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util.xsd"> <!-- bean definitions here -->
+
+<!--    <bean id="PaymentBean1"-->
+<!--            class="org.akbhai.Payment.PaymentService">-->
+<!--            <constructor-arg name = "type" value="UPI"/>-->
+<!--            <constructor-arg name = "retryCount" value="2"/>-->
+<!--    </bean>-->
+<!--    <bean id="orderBean1" class="org.akbhai.OrderService">-->
+<!--            <constructor-arg ref="PaymentBean1"/>-->
+<!--    </bean>-->
+
+<!--&lt;!&ndash;    <bean id="orderBean2" class="org.akbhai.OrderService"></bean>&ndash;&gt;-->
+
+<!--    <bean id="UpiPaymentService" class="org.akbhai.Payment.UPIPaymentService"/>-->
+<!--    <bean id="CardPaymentService" class="org.akbhai.Payment.CardPaymentService"/>-->
+<!--    <bean id="OrderServiceBean" class="org.akbhai.OrderService">-->
+<!--        <constructor-arg ref="UpiPaymentService"/>-->
+<!--    </bean>-->
+<!--    <bean id="UserBean" class="org.akbhai.UserService" scope="prototype">-->
+<!--        <constructor-arg name="usenames">-->
+<!--            <map>-->
+<!--                <entry key="1" value="Adiyta" />-->
+<!--                <entry key="2" value="Rohit" />-->
+<!--                <entry key="3" value="Mohan" />-->
+<!--            </map>-->
+<!--        </constructor-arg>-->
+<!--    </bean>-->
+
+    <bean id="userService" class="org.akbhai.UserService"
+          init-method="init"
+          destroy-method="cleanup"
+    />
+
+</beans>
